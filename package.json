@@ -1,0 +1,62 @@
+{
+  "name": "@postoca/n8n-nodes-postoca",
+  "version": "0.1.0",
+  "description": "n8n community node for Postoca: create, approve, schedule and publish social media posts",
+  "license": "MIT",
+  "homepage": "https://postoca.com.br",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "postoca",
+    "social-media",
+    "instagram",
+    "scheduling"
+  ],
+  "author": {
+    "name": "Postoca",
+    "email": "contato@postoca.com.br"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ErickONunes/n8n-nodes-postoca.git"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist",
+    "!dist/**/*.tsbuildinfo"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/PostocaApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Postoca/Postoca.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "*",
+    "eslint": "9.32.0",
+    "prettier": "3.6.2",
+    "release-it": "^21.1.0",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "bugs": {
+    "url": "https://github.com/ErickONunes/n8n-nodes-postoca/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
